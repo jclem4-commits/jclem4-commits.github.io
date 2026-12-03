@@ -3,20 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cat &amp; Potions</title>
+<title>C2EE – Nos jeux</title>
+<meta name="description" content="Les jeux mobiles de C2EE : Cat &amp; Potions et Mots Éclatés, sur Google Play.">
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+  body { font-family: system-ui, sans-serif; max-width: 680px; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #222; background: #faf8fc; }
   h1 { margin-bottom: .25rem; }
+  .intro { color: #555; margin-top: 0; }
+  .game { display: flex; gap: 1.25rem; align-items: flex-start; background: #fff; border-radius: 16px; padding: 1.25rem; margin: 1.5rem 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .game img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+  .game h2 { margin: 0 0 .25rem; font-size: 1.25rem; }
+  .game p { margin: 0 0 .5rem; }
+  .game ul { margin: 0; padding-left: 1.1rem; }
   a { color: #6a3fb5; }
+  footer { margin-top: 2.5rem; color: #666; font-size: .9rem; }
+  @media (max-width: 480px) { .game { flex-direction: column; } }
 </style>
 </head>
 <body>
-  <h1>Cat &amp; Potions : Match 3</h1>
-  <p>Un jeu d'alignement de potions pour soigner Réglisse, le chat noir. / A potion match-3 game to heal Licorice the black cat.</p>
-  <ul>
-    <li><a href="https://play.google.com/store/apps/details?id=com.c2ee.catandpotions">Google Play</a></li>
-    <li><a href="https://sites.google.com/view/cat-and-potions/accueil">Politique de confidentialité / Privacy policy</a></li>
-    <li>Contact : <a href="mailto:ddgametiz@gmail.com">ddgametiz@gmail.com</a></li>
-  </ul>
+  <h1>C2EE – Nos jeux</h1>
+  <p class="intro">Des jeux mobiles gratuits pour Android. / Free mobile games for Android.</p>
+
+  <section class="game">
+    <img src="img/cat-and-potions.png" alt="Icône de Cat &amp; Potions">
+    <div>
+      <h2>Cat &amp; Potions : Match 3</h2>
+      <p>Aligne les potions pour soigner Réglisse, le chat noir, et affronte les monstres de Malvira.<br>
+         <em>Match potions to heal Licorice the black cat and fight Malvira's monsters.</em></p>
+      <ul>
+        <li><a href="https://play.google.com/store/apps/details?id=com.c2ee.catandpotions">Google Play</a></li>
+        <li><a href="https://sites.google.com/view/cat-and-potions/accueil">Politique de confidentialité / Privacy policy</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="game">
+    <img src="img/mots-eclates.png" alt="Icône de Mots Éclatés">
+    <div>
+      <h2>Mots Éclatés : mots croisés</h2>
+      <p>Des mots croisés à thème dont les mots ont éclaté en morceaux : remets chaque morceau à sa place !</p>
+      <ul>
+        <li><a href="https://play.google.com/store/apps/details?id=com.c2ee.motseclates">Google Play</a></li>
+        <li><a href="mots-eclates/">Page du jeu</a></li>
+        <li><a href="mots-eclates/confidentialite.html">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>Contact : <a href="mailto:ddgametiz@gmail.com">ddgametiz@gmail.com</a></footer>
 </body>
 </html>
