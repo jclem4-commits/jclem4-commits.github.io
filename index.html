@@ -4,65 +4,104 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>C2EE – Nos jeux</title>
-<meta name="description" content="Les jeux mobiles de C2EE : Lucioles, Cat &amp; Potions et Mots Éclatés, sur Google Play.">
-<style>
-  body { font-family: system-ui, sans-serif; max-width: 680px; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #222; background: #faf8fc; }
-  h1 { margin-bottom: .25rem; }
-  .intro { color: #555; margin-top: 0; }
-  .game { display: flex; gap: 1.25rem; align-items: flex-start; background: #fff; border-radius: 16px; padding: 1.25rem; margin: 1.5rem 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
-  .game img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
-  .game h2 { margin: 0 0 .25rem; font-size: 1.25rem; }
-  .game p { margin: 0 0 .5rem; }
-  .game ul { margin: 0; padding-left: 1.1rem; }
-  a { color: #6a3fb5; }
-  footer { margin-top: 2.5rem; color: #666; font-size: .9rem; }
-  @media (max-width: 480px) { .game { flex-direction: column; } }
-</style>
+<meta name="description" content="Les jeux mobiles de C2EE sur Google Play : Lucioles, Cat &amp; Potions, Mots éclatés.">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-  <h1>C2EE – Nos jeux</h1>
-  <p class="intro">Des jeux mobiles gratuits pour Android. / Free mobile games for Android.</p>
-
-  <section class="game">
-    <img src="img/lucioles.png" alt="Icône de Lucioles">
+<body class="accueil">
+<nav><span></span><span class="langues"><button data-choix="fr">FR</button><button data-choix="en">EN</button></span></nav>
+<main>
+<div class="langue" data-lang="fr">
+<header class="titre"><h1>C2EE – Nos jeux</h1><p>Des jeux mobiles gratuits pour Android, faits avec soin en France.</p></header>
+<div class="grille">
+<article class="jeu-carte" style="--accent:#f5c95c;--fond:#0b1030">
+  <a href="lucioles/"><img class="banniere" src="lucioles/img/banniere-fr.webp" width="1024" height="500" alt="" loading="lazy"></a>
+  <div class="corps">
+    <img class="icone" src="img/lucioles.png" width="192" height="192" alt="">
     <div>
-      <h2>Lucioles : filets de lumière</h2>
-      <p>Trace des boucles au doigt, attrape les lucioles et remplis les bocaux !<br>
-         <em>Draw loops with your finger, catch fireflies and fill the jars!</em></p>
-      <ul>
-        <li><a href="https://play.google.com/store/apps/details?id=com.c2ee.lucioles">Google Play</a></li>
-        <li><a href="lucioles/">Page du jeu</a></li>
-        <li><a href="lucioles/confidentialite.html">Politique de confidentialité / Privacy policy</a></li>
-      </ul>
+      <span class="genre">Jeu détente</span>
+      <h2><a href="lucioles/">Lucioles : filets de lumière</a></h2>
+      <p>Trace des boucles au doigt, attrape les lucioles et remplis les bocaux !</p>
+      <div class="actions"><a class="bouton" href="lucioles/">Découvrir le jeu</a>
+        <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.c2ee.lucioles&hl=fr">▶&nbsp; Google Play</a></div>
     </div>
-  </section>
-
-  <section class="game">
-    <img src="img/cat-and-potions.png" alt="Icône de Cat &amp; Potions">
+  </div>
+</article>
+<article class="jeu-carte" style="--accent:#8ee35a;--fond:#1e0d36">
+  <a href="cat-and-potions/"><img class="banniere" src="cat-and-potions/img/banniere-fr.webp" width="1024" height="500" alt="" loading="lazy"></a>
+  <div class="corps">
+    <img class="icone" src="img/cat-and-potions.png" width="192" height="192" alt="">
     <div>
-      <h2>Cat &amp; Potions : Match 3</h2>
-      <p>Aligne les potions pour soigner Réglisse, le chat noir, et affronte les monstres de Malvira.<br>
-         <em>Match potions to heal Licorice the black cat and fight Malvira's monsters.</em></p>
-      <ul>
-        <li><a href="https://play.google.com/store/apps/details?id=com.c2ee.catandpotions">Google Play</a></li>
-        <li><a href="https://sites.google.com/view/cat-and-potions/accueil">Politique de confidentialité / Privacy policy</a></li>
-      </ul>
+      <span class="genre">Match 3</span>
+      <h2><a href="cat-and-potions/">Cat &amp; Potions : Match 3</a></h2>
+      <p>Aligne les potions, combats les monstres de Malvira et sauve Réglisse le chat !</p>
+      <div class="actions"><a class="bouton" href="cat-and-potions/">Découvrir le jeu</a>
+        <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.c2ee.catandpotions&hl=fr">▶&nbsp; Google Play</a></div>
     </div>
-  </section>
-
-  <section class="game">
-    <img src="img/mots-eclates.png" alt="Icône de Mots Éclatés">
+  </div>
+</article>
+<article class="jeu-carte" style="--accent:#f0c27b;--fond:#24103f">
+  <a href="mots-eclates/"><img class="banniere" src="mots-eclates/img/banniere-fr.webp" width="1024" height="500" alt="" loading="lazy"></a>
+  <div class="corps">
+    <img class="icone" src="img/mots-eclates.png" width="192" height="192" alt="">
     <div>
-      <h2>Mots Éclatés : mots croisés</h2>
-      <p>Des mots croisés à thème dont les mots ont éclaté en morceaux : remets chaque morceau à sa place !</p>
-      <ul>
-        <li><a href="https://play.google.com/store/apps/details?id=com.c2ee.motseclates">Google Play</a></li>
-        <li><a href="mots-eclates/">Page du jeu</a></li>
-        <li><a href="mots-eclates/confidentialite.html">Politique de confidentialité</a></li>
-      </ul>
+      <span class="genre">Mots croisés</span>
+      <h2><a href="mots-eclates/">Mots éclatés : mots croisés</a></h2>
+      <p>Des mots croisés à thème ont éclaté : remets chaque morceau à sa place !</p>
+      <div class="actions"><a class="bouton" href="mots-eclates/">Découvrir le jeu</a>
+        <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.c2ee.motseclates&hl=fr">▶&nbsp; Google Play</a></div>
     </div>
-  </section>
-
-  <footer>Contact : <a href="mailto:ddgametiz@gmail.com">ddgametiz@gmail.com</a></footer>
+  </div>
+</article>
+</div>
+<footer>Contact : <a href="mailto:ddgametiz@gmail.com">ddgametiz@gmail.com</a> · © C2EE</footer>
+</div>
+<div class="langue" data-lang="en" hidden>
+<header class="titre"><h1>C2EE – Our games</h1><p>Free mobile games for Android, carefully made in France.</p></header>
+<div class="grille">
+<article class="jeu-carte" style="--accent:#f5c95c;--fond:#0b1030">
+  <a href="lucioles/"><img class="banniere" src="lucioles/img/banniere-en.webp" width="1024" height="500" alt="" loading="lazy"></a>
+  <div class="corps">
+    <img class="icone" src="img/lucioles.png" width="192" height="192" alt="">
+    <div>
+      <span class="genre">Relaxing game</span>
+      <h2><a href="lucioles/">Lucioles: Nets of Light</a></h2>
+      <p>Draw loops with your finger, catch fireflies and fill the jars!</p>
+      <div class="actions"><a class="bouton" href="lucioles/">Discover the game</a>
+        <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.c2ee.lucioles&hl=en">▶&nbsp; Google Play</a></div>
+    </div>
+  </div>
+</article>
+<article class="jeu-carte" style="--accent:#8ee35a;--fond:#1e0d36">
+  <a href="cat-and-potions/"><img class="banniere" src="cat-and-potions/img/banniere-en.webp" width="1024" height="500" alt="" loading="lazy"></a>
+  <div class="corps">
+    <img class="icone" src="img/cat-and-potions.png" width="192" height="192" alt="">
+    <div>
+      <span class="genre">Match 3</span>
+      <h2><a href="cat-and-potions/">Cat &amp; Potions: Match 3</a></h2>
+      <p>Match potions, battle Malvira&#x27;s monsters and save Licorice the black cat!</p>
+      <div class="actions"><a class="bouton" href="cat-and-potions/">Discover the game</a>
+        <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.c2ee.catandpotions&hl=en">▶&nbsp; Google Play</a></div>
+    </div>
+  </div>
+</article>
+<article class="jeu-carte" style="--accent:#f0c27b;--fond:#24103f">
+  <a href="mots-eclates/"><img class="banniere" src="mots-eclates/img/banniere-fr.webp" width="1024" height="500" alt="" loading="lazy"></a>
+  <div class="corps">
+    <img class="icone" src="img/mots-eclates.png" width="192" height="192" alt="">
+    <div>
+      <span class="genre">French crossword game</span>
+      <h2><a href="mots-eclates/">Mots éclatés : mots croisés</a></h2>
+      <p>A French-language crossword game: put the burst words back together!</p><p class="note">This game is in French only.</p>
+      <div class="actions"><a class="bouton" href="mots-eclates/">Discover the game</a>
+        <a class="bouton-play" href="https://play.google.com/store/apps/details?id=com.c2ee.motseclates&hl=en">▶&nbsp; Google Play</a></div>
+    </div>
+  </div>
+</article>
+</div>
+<footer>Contact : <a href="mailto:ddgametiz@gmail.com">ddgametiz@gmail.com</a> · © C2EE</footer>
+</div>
+</main>
+<script>const T={};</script>
+<script src="site.js"></script>
 </body>
 </html>

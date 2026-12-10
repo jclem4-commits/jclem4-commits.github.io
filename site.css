@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+a{color:inherit}
+[hidden]{display:none!important}
+nav{max-width:1040px;margin:0 auto;padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center}
+nav .retour{text-decoration:none;opacity:.85}
+nav .retour:hover{opacity:1}
+.langues button{font:inherit;font-size:.85rem;font-weight:600;background:none;border:1px solid currentColor;color:inherit;
+  opacity:.55;border-radius:999px;padding:.2rem .7rem;margin-left:.35rem;cursor:pointer}
+.langues button.actif{opacity:1}
+main{max-width:1040px;margin:0 auto;padding:0 1.25rem 3rem}
+footer{margin-top:3rem;font-size:.9rem;opacity:.75;text-align:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.bouton-play,.bouton{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:.65rem 1.3rem}
+.bouton-play{background:var(--accent);color:#141414;box-shadow:0 4px 18px color-mix(in srgb,var(--accent) 40%,transparent)}
+.bouton-play:hover{filter:brightness(1.08)}
+.bouton{border:2px solid var(--accent);color:inherit}
+
+/* Page d'un jeu */
+body.jeu{background:radial-gradient(ellipse at top,var(--fond2),var(--fond) 70%) fixed;background-color:var(--fond);color:var(--texte)}
+.jeu .banniere{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.identite{display:flex;gap:1.5rem;align-items:center;margin:-56px 1.5rem 0;position:relative}
+.identite .icone{width:132px;height:132px;border-radius:30px;flex:none;box-shadow:0 8px 26px rgba(0,0,0,.5);
+  border:3px solid var(--fond)}
+.identite h1{margin:3.2rem 0 .2rem;font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.15}
+.identite .courte{margin:0 0 1rem;color:var(--doux);font-size:1.1rem}
+.intro{font-size:1.15rem;max-width:760px;margin:2.2rem auto;text-align:center}
+.captures{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem .25rem 1.25rem;margin:0 -.25rem}
+.capture{flex:none;scroll-snap-align:start;border:0;padding:0;background:none;cursor:zoom-in;border-radius:18px;overflow:hidden;
+  box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.capture img{display:block;width:210px;height:auto}
+.cartes{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.1rem;margin-top:2rem}
+.carte{background:var(--carte);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:1.25rem 1.35rem}
+.carte .emoji{font-size:1.8rem;line-height:1}
+.carte h3{margin:.5rem 0 .5rem;color:var(--accent);font-size:1.1rem}
+.carte p{margin:.3rem 0;color:var(--doux)}
+.carte ul{margin:.3rem 0 0;padding-left:1.1rem;color:var(--doux)}
+.carte li{margin:.2rem 0}
+.fin{text-align:center;font-size:1.2rem;font-style:italic;margin:2.5rem auto 1.5rem;max-width:700px}
+.bouton-play.grand{display:table;margin:0 auto;font-size:1.1rem;padding:.85rem 1.8rem}
+dialog{border:0;padding:0;background:none;max-width:95vw;max-height:95vh}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog img{display:block;max-height:88vh;max-width:95vw;border-radius:16px}
+dialog button{display:block;margin:.75rem auto 0;font:inherit;background:#fff;border:0;border-radius:999px;padding:.4rem 1.2rem;cursor:pointer}
+@media (max-width:640px){
+  .identite{flex-direction:column;align-items:flex-start;margin:-48px .75rem 0;gap:.5rem}
+  .identite .icone{width:96px;height:96px;border-radius:22px}
+  .identite h1{margin-top:.4rem}
+  .capture img{width:160px}
+}
+
+/* Accueil */
+body.accueil{background:linear-gradient(180deg,#171236,#0d0b1f);background-attachment:fixed;color:#f1eeff}
+.titre{text-align:center;margin:1.5rem 0 2.5rem}
+.titre h1{font-size:clamp(2rem,6vw,3rem);margin:0}
+.titre p{color:#c3bde6;margin:.4rem 0 0;font-size:1.1rem}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem}
+.jeu-carte{background:color-mix(in srgb,var(--fond) 85%,#fff 4%);border:1px solid rgba(255,255,255,.09);border-radius:22px;overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .2s}
+.jeu-carte:hover{transform:translateY(-4px)}
+.jeu-carte .banniere{display:block;width:100%;height:auto}
+.jeu-carte .corps{display:flex;gap:1rem;padding:0 1.25rem 1.4rem}
+.jeu-carte .icone{width:76px;height:76px;border-radius:18px;margin-top:-30px;border:3px solid var(--fond);flex:none}
+.jeu-carte .genre{display:inline-block;margin-top:.8rem;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.jeu-carte h2{margin:.15rem 0 .35rem;font-size:1.25rem;line-height:1.2}
+.jeu-carte h2 a{text-decoration:none}
+.jeu-carte p{margin:0 0 .9rem;color:#d4cfee}
+.jeu-carte .note{font-size:.85rem;font-style:italic;opacity:.8}
+.jeu-carte .actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.jeu-carte .actions a{padding:.5rem 1rem;font-size:.95rem}
